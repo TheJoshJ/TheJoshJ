@@ -42,12 +42,6 @@ Public portfolio site for TheRSGuy
 ### CFA Greystone Team Site - [Live Site](https://cfagreystone.com)
 Team portal for the Chick-Fil-A Greystone Team. Frontend site with fully functional CMS to update site content.
 
-### RS3.Dev - [Live Site](https://rs3.dev) | [Docs](https://api.rs3.dev/docs/) | [Proposal](https://rs3.dev/proposal)
-Public RuneScape API powering TheRSGuide and FeatFinder.
-
-### RS3 Creator Program - [Beta Site](https://react-frontend-production-85d5.up.railway.app/) (Under Construction)
-A deomo site made for the RuneScape Creator Program featuring an explore page as well as program information
-
 ---
 
 <p align="center">
