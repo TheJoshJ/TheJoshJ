@@ -21,7 +21,7 @@ Outside of work, I create tools and applications for the **RuneScape community**
 
 ### The RS Guide - [Github](https://github.com/TheRSGuide/TheRSGuide.com) | [Live Site](https://thersguide.com)
 A beginner's guide for RuneScape players. Lead developer on this open source project.</br>
-**1M+ page views and 100K+ unique visitors in the first 6 months**
+**2m+ page views and 300k unique visitors and counting**
 
 ### GEPrice - [Live Site](https://geprice.com)
 A crowdsourced price tracking platform for RuneScape items, featuring a Discord bot for community submissions, automated validation algorithms, and a public API.</br>
